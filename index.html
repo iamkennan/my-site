@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kennan Baker — Resume</title>
+  <style>
+    :root{
+      --ink:#111827;
+      --muted:#4b5563;
+      --rule:#e5e7eb;
+      --bg:#ffffff;
+      --chip:#f3f4f6;
+      --accent:#0f172a;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:#f9fafb;color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,"Noto Sans","Liberation Sans",sans-serif}
+    a{color:inherit;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .page{
+      max-width: 900px;
+      margin: 28px auto;
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 34px 38px;
+      box-shadow: 0 10px 30px rgba(17,24,39,.06);
+    }
+    header{
+      display:flex;
+      justify-content:space-between;
+      gap:18px;
+      align-items:flex-start;
+      padding-bottom:16px;
+      border-bottom:1px solid var(--rule);
+      margin-bottom:18px;
+    }
+    .name{
+      font-size: 34px;
+      line-height:1.05;
+      letter-spacing:-.02em;
+      margin:0 0 6px 0;
+      font-weight: 800;
+      color:var(--accent);
+      text-transform: uppercase;
+    }
+    .headline{
+      margin:0;
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .contact{
+      text-align:right;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+      white-space: nowrap;
+    }
+    .contact strong{color:var(--ink);font-weight:700}
+    main{
+      display:grid;
+      grid-template-columns: 1.6fr .9fr;
+      gap: 26px;
+    }
+    section{margin: 0 0 16px 0}
+    .sec-title{
+      font-size: 12px;
+      letter-spacing:.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 8px 0;
+      font-weight: 800;
+    }
+    .summary{
+      margin:0;
+      font-size: 13.5px;
+      line-height:1.55;
+      color: var(--ink);
+    }
+    .chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .chip{
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--chip);
+      border: 1px solid var(--rule);
+      color: #111827;
+      font-weight: 600;
+    }
+    .role{
+      margin: 0 0 14px 0;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .role:last-child{border-bottom:none;padding-bottom:0}
+    .role h3{
+      margin:0;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .role .meta{
+      margin: 3px 0 8px 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    .meta .dot{opacity:.6}
+    ul{
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+    li{margin: 4px 0}
+    .results{
+      margin-top:8px;
+      padding: 10px 12px;
+      background: #fafafa;
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+    }
+    .results-title{
+      font-size:12px;
+      font-weight: 800;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing:.08em;
+      margin:0 0 6px 0;
+    }
+    .results ul{font-size: 12.8px}
+    .aside-card{
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 14px 14px;
+      background: #fcfcfd;
+    }
+    .aside-card + .aside-card{margin-top:12px}
+    .small{
+      margin:0;
+      font-size: 12.8px;
+      color: var(--ink);
+      line-height:1.5;
+    }
+    .muted{color:var(--muted)}
+    .license{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+      font-size: 12.8px;
+      line-height: 1.4;
+    }
+    .license strong{font-weight:800}
+    footer{
+      margin-top:18px;
+      padding-top:14px;
+      border-top: 1px solid var(--rule);
+      font-size: 11.5px;
+      color: var(--muted);
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    /* Print */
+    @media print{
+      body{background:#fff}
+      .page{box-shadow:none;border:none;margin:0;border-radius:0}
+      a{text-decoration:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1 class="name">KENNAN BAKER</h1>
+        <p class="headline">Business Development &amp; Sales Management | Revenue Growth | CRM &amp; Operations</p>
+      </div>
+      <div class="contact">
+        <div><strong>Joplin, Missouri</strong></div>
+        <div>Phone: <span class="muted">417-434-0571</span></div>
+        <div>Email: <span class="muted">kennanbaker@gmail.com</span></div>
+        <div>LinkedIn: <span class="muted">www.linkedin.com/in/ken-iam/</span></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT COLUMN -->
+      <div>
+        <section>
+          <h2 class="sec-title">Professional Summary</h2>
+          <p class="summary">
+            Business development and sales management professional with 11 years of experience driving revenue growth,
+            leading sales teams, and managing CRM, pipeline, and compliance across automotive and financial services.
+            Proven ability to coach teams of 15–20, improve conversion rates, generate new business opportunities,
+            and maintain consistent sales volume in regulated environments. Known for hands-on leadership, operational
+            discipline, and data-driven decision-making.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="sec-title">Professional Experience</h2>
+
+          <div class="role">
+            <h3>Business Development Executive</h3>
+            <div class="meta">
+              <span><strong>Fletcher Auto Group</strong></span>
+              <span class="dot">•</span>
+              <span>2021 – 2025</span>
+            </div>
+            <ul>
+              <li>Led and coached <strong>15–20 sales professionals</strong>, driving consistent target attainment and team accountability.</li>
+              <li> <strong>CRM strategy</strong>, pipeline tracking, lead distribution, and performance reporting.</li>
+              <li>Developed and executed business development initiatives to expand new and existing accounts.</li>
+              <li>Partnered with sales, finance, and operations leadership to improve conversion rates, compliance, and profitability.</li>
+            </ul>
+            <div class="results">
+              <p class="results-title">Selected Results</p>
+              <ul>
+                <li>Contributed to <strong>double-digit revenue growth</strong> through coaching, KPI tracking, and pipeline optimization.</li>
+                <li>Improved close rates and follow-up consistency through structured sales processes.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="role">
+            <h3>General Manager</h3>
+            <div class="meta">
+              <span><strong>G.L. Tucker Auto Sales</strong></span>
+              <span class="dot">•</span>
+              <span>2017 – 2019</span>
+            </div>
+            <ul>
+              <li>Managed full dealership operations including sales, finance, inventory, staffing, and compliance.</li>
+              <li>Led hiring, training, performance management, and day-to-day sales operations.</li>
+              <li>Controlled costs, optimized workflows, and improved overall store profitability.</li>
+              <li>Oversaw CRM usage, lead generation, and customer retention efforts.</li>
+            </ul>
+          </div>
+
+          <div class="role">
+            <h3>Internet Sales Manager / Auto Finance Manager</h3>
+            <div class="meta">
+              <span><strong>Jay Hatfield Chevrolet Buick</strong></span>
+              <span class="dot">•</span>
+              <span>2019 – 2020</span>
+            </div>
+            <ul>
+              <li>Managed digital lead pipeline with approximately <strong>75% close rate</strong>.</li>
+              <li>Closed <strong>15+ loans per month</strong>, reviewing contracts for funding and compliance.</li>
+              <li>Structured deals and increased warranty/protection product penetration (<strong>~$1,100 PVR</strong>).</li>
+              <li>Coordinated online promotions and supported lead-generation initiatives.</li>
+            </ul>
+          </div>
+
+          <div class="role">
+            <h3>Life &amp; Health Insurance Agent</h3>
+            <div class="meta">
+              <span><strong>Symmetry Financial Group</strong></span>
+              <span class="dot">•</span>
+              <span>2025</span>
+            </div>
+            <ul>
+              <li>Sold regulated life and health insurance products through consultative sales.</li>
+              <li>Managed full sales cycle including prospecting, underwriting coordination, and compliance.</li>
+              <li>Supported and mentored licensed agents while maintaining personal production.</li>
+            </ul>
+          </div>
+
+          <div class="role">
+            <h3>Connectivity Sales Representative</h3>
+            <div class="meta">
+              <span><strong>AT&amp;T</strong></span>
+              <span class="dot">•</span>
+              <span>Aug 2025 – Present</span>
+            </div>
+            <ul>
+              <li>Consultative retail sales focused on matching customers with wireless, TV, and home internet solutions.</li>
+              <li>Supported customer retention through needs-based recommendations and service troubleshooting.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <aside>
+        <div class="aside-card">
+          <h2 class="sec-title">Core Capabilities</h2>
+          <div class="chips">
+            <span class="chip">Sales Leadership</span>
+            <span class="chip">Business Development</span>
+            <span class="chip">CRM Ownership</span>
+            <span class="chip">Pipeline Management</span>
+            <span class="chip">Forecasting &amp; KPIs</span>
+            <span class="chip">Retention</span>
+            <span class="chip">Process Improvement</span>
+            <span class="chip">Compliance</span>
+            <span class="chip">Negotiation</span>
+          </div>
+        </div>
+
+        <div class="aside-card">
+          <h2 class="sec-title">License</h2>
+          <div class="license">
+            <div><strong>Missouri Life &amp; Health Insurance License</strong></div>
+            <div class="muted">NPN 20173074</div>
+            <div class="muted">Active through 12/02/2026</div>
+          </div>
+        </div>
+
+        <div class="aside-card">
+          <h2 class="sec-title">Keywords (ATS)</h2>
+          <p class="small muted">
+            Sales Management, Business Development, Account Growth, CRM, Lead Distribution, Pipeline Forecasting, KPIs,
+            Conversion Optimization, Customer Retention, Compliance, Financial Services, Contract Review, Deal Structuring.
+          </p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>Resume — Kennan Baker</div>
+      <div class="muted">Tip: Save as PDF from your browser print dialog.</div>
+    </footer>
+  </div>
+</body>
+</html>
